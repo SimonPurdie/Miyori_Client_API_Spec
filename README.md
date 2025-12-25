@@ -1,0 +1,1 @@
+This is a repo just to contain the living doc for the current API spec for clients interacting with [the Miyori project](https://github.com/SimonPurdie/Miyori).
